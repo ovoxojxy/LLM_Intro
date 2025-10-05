@@ -1,2 +1,2 @@
-Intro to LLM notebook for Algoverse
+Intro to LLM notebook for Algoverse research
 
